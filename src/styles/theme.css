@@ -1,0 +1,527 @@
+:root {
+  --font-size: 16px;
+
+  /* Primary: Deep Green */
+  --primary: #1E3A8A;
+  --primary-foreground: #FFFFFF;
+
+  /* Background: Warm Off White */
+  --background: #FAF9F6;
+  --foreground: #1F2937;
+
+  /* Card: White with shadow */
+  --card: #FFFFFF;
+  --card-foreground: #1F2937;
+
+  /* Popover */
+  --popover: #FFFFFF;
+  --popover-foreground: #1F2937;
+
+  /* Secondary: Soft Green */
+  --secondary: #E8F5E9;
+  --secondary-foreground: #1E3A8A;
+
+  /* Muted: Gray */
+  --muted: #F3F4F6;
+  --muted-foreground: #6B7280;
+
+  /* Accent: Light Green */
+  --accent: #C8E6C9;
+  --accent-foreground: #064E3B;
+
+  /* Destructive: Soft Red */
+  --destructive: #EF5350;
+  --destructive-foreground: #FFFFFF;
+
+  /* Border & Input */
+  --border: #E5E7EB;
+  --input: #E5E7EB;
+  --ring: #1E3A8A;
+
+  /* Charts (Placeholder) */
+  --chart-1: #1E3A8A;
+  --chart-2: #E8F5E9;
+  --chart-3: #C8E6C9;
+  --chart-4: #EF5350;
+  --chart-5: #FBBF24;
+
+  /* Radius */
+  --radius: 1rem;
+  /* 16px */
+
+  /* Sidebar (Admin) */
+  --sidebar: #FFFFFF;
+  --sidebar-foreground: #1F2937;
+  --sidebar-primary: #1E3A8A;
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-accent: #E8F5E9;
+  --sidebar-accent-foreground: #1E3A8A;
+  --sidebar-border: #E5E7EB;
+  --sidebar-ring: #1E3A8A;
+
+  /* Font Weights */
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+}
+
+/* Logo Bluish Accent Theme Mode (UNIVERSAL SITE-WIDE & ADMIN OVERRIDES) */
+:root.theme-blue,
+html.theme-blue {
+  --primary: #1E3A8A;
+  --primary-foreground: #FFFFFF;
+  --secondary: #EFF6FF;
+  --secondary-foreground: #1E3A8A;
+  --accent: #DBEAFE;
+  --accent-foreground: #1E3A8A;
+  --ring: #1E3A8A;
+  --chart-1: #1E3A8A;
+  --chart-2: #EFF6FF;
+  --sidebar-primary: #1E3A8A;
+  --sidebar-accent: #EFF6FF;
+  --sidebar-accent-foreground: #1E3A8A;
+  --sidebar-ring: #1E3A8A;
+}
+
+/* 1. Solid Green Background Overrides -> Royal Blue (#1E3A8A) */
+html.theme-blue [class*="bg-[#1E3A8A]"],
+html.theme-blue [class*="bg-[#1E3A8A]"],
+html.theme-blue [class*="bg-[#0c593f]"],
+html.theme-blue [class*="bg-[#0b543c]"],
+html.theme-blue [class*="bg-[#0b523a]"],
+html.theme-blue [class*="bg-[#054e3b]"],
+html.theme-blue [class*="bg-emerald-400"],
+html.theme-blue [class*="bg-emerald-500"],
+html.theme-blue [class*="bg-emerald-600"],
+html.theme-blue [class*="bg-emerald-700"],
+html.theme-blue [class*="bg-emerald-800"],
+html.theme-blue [class*="bg-emerald-900"] {
+  background-color: #1E3A8A !important;
+}
+
+/* 2. Dark Green Card Backgrounds -> Deep Navy (#0F172A) */
+html.theme-blue [class*="bg-emerald-950"] {
+  background-color: #0F172A !important;
+}
+
+/* 3. Light / Tinted Green Backgrounds -> Ice Blue (#EFF6FF) */
+html.theme-blue [class*="bg-[#1E3A8A]/"],
+html.theme-blue [class*="bg-[#1E3A8A]/"],
+html.theme-blue [class*="bg-emerald-50"],
+html.theme-blue [class*="bg-emerald-100"],
+html.theme-blue [class*="bg-emerald-200"],
+html.theme-blue [class*="bg-emerald-300"],
+html.theme-blue [class*="bg-emerald-400/"],
+html.theme-blue [class*="bg-emerald-500/"] {
+  background-color: #EFF6FF !important;
+}
+
+/* 4. Green Text Colors -> Royal Blue (#1E3A8A) */
+html.theme-blue [class*="text-[#1E3A8A]"],
+html.theme-blue [class*="text-[#1E3A8A]"],
+html.theme-blue [class*="text-[#0c593f]"],
+html.theme-blue [class*="text-[#0b543c]"],
+html.theme-blue [class*="text-[#0b523a]"],
+html.theme-blue [class*="text-[#054e3b]"],
+html.theme-blue [class*="text-emerald-500"],
+html.theme-blue [class*="text-emerald-600"],
+html.theme-blue [class*="text-emerald-700"],
+html.theme-blue [class*="text-emerald-800"],
+html.theme-blue [class*="text-emerald-900"],
+html.theme-blue [class*="text-emerald-950"] {
+  color: #1E3A8A !important;
+}
+
+/* 5. Light Green Text on Dark Cards -> Soft Blue (#DBEAFE) */
+html.theme-blue [class*="text-emerald-100"],
+html.theme-blue [class*="text-emerald-200"],
+html.theme-blue [class*="text-emerald-300"] {
+  color: #DBEAFE !important;
+}
+
+/* 6. Green Borders -> Blue Borders (#1E3A8A / #BFDBFE) */
+html.theme-blue [class*="border-[#1E3A8A]"],
+html.theme-blue [class*="border-[#1E3A8A]"],
+html.theme-blue [class*="border-emerald-400"],
+html.theme-blue [class*="border-emerald-500"],
+html.theme-blue [class*="border-emerald-600"],
+html.theme-blue [class*="border-emerald-700"],
+html.theme-blue [class*="border-emerald-800"] {
+  border-color: #1E3A8A !important;
+}
+
+html.theme-blue [class*="border-[#1E3A8A]/"],
+html.theme-blue [class*="border-[#1E3A8A]/"],
+html.theme-blue [class*="border-emerald-100"],
+html.theme-blue [class*="border-emerald-200"],
+html.theme-blue [class*="border-emerald-300"],
+html.theme-blue [class*="border-emerald-400/"],
+html.theme-blue [class*="border-emerald-500/"] {
+  border-color: #BFDBFE !important;
+}
+
+/* 7. Hover State Overrides */
+html.theme-blue [class*="hover:bg-[#1E3A8A]"]:hover,
+html.theme-blue [class*="hover:bg-[#0c593f]"]:hover,
+html.theme-blue [class*="hover:bg-[#0b523a]"]:hover,
+html.theme-blue [class*="hover:bg-emerald-600"]:hover,
+html.theme-blue [class*="hover:bg-emerald-700"]:hover,
+html.theme-blue [class*="hover:bg-emerald-800"]:hover {
+  background-color: #1E40AF !important;
+}
+
+html.theme-blue [class*="hover:text-[#1E3A8A]"]:hover,
+html.theme-blue [class*="hover:text-[#0b523a]"]:hover,
+html.theme-blue [class*="hover:text-emerald-600"]:hover,
+html.theme-blue [class*="group-hover:text-[#1E3A8A]"]:hover,
+html.theme-blue .group:hover [class*="group-hover:text-[#1E3A8A]"],
+html.theme-blue .group:hover [class*="group-hover:text-emerald-600"] {
+  color: #1E3A8A !important;
+}
+
+/* 8. Rings, Focus, Accents, Fills & Shadows */
+html.theme-blue [class*="ring-[#1E3A8A]"],
+html.theme-blue [class*="focus:ring-[#1E3A8A]"],
+html.theme-blue [class*="focus:ring-[#1E3A8A]/30"] {
+  --tw-ring-color: #1E3A8A !important;
+}
+
+html.theme-blue [class*="focus:border-[#1E3A8A]"] {
+  border-color: #1E3A8A !important;
+}
+
+html.theme-blue [class*="accent-[#1E3A8A]"] {
+  accent-color: #1E3A8A !important;
+}
+
+html.theme-blue [class*="shadow-[#1E3A8A]"],
+html.theme-blue [class*="shadow-[#1E3A8A]/20"] {
+  --tw-shadow-color: rgba(30, 58, 138, 0.25) !important;
+}
+
+/* 9. Tailwind Gradient Overrides */
+html.theme-blue [class*="from-[#1E3A8A]"],
+html.theme-blue [class*="from-[#1E3A8A]"],
+html.theme-blue [class*="from-emerald-"] {
+  --tw-gradient-from: #1E3A8A !important;
+  --tw-gradient-to: rgb(30 58 138 / 0) !important;
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to) !important;
+}
+
+html.theme-blue [class*="via-[#1E3A8A]"],
+html.theme-blue [class*="via-[#1E3A8A]"],
+html.theme-blue [class*="via-emerald-"] {
+  --tw-gradient-via: #1E3A8A !important;
+}
+
+html.theme-blue [class*="to-[#1E3A8A]"],
+html.theme-blue [class*="to-[#1E3A8A]"],
+html.theme-blue [class*="to-emerald-600"],
+html.theme-blue [class*="to-emerald-700"],
+html.theme-blue [class*="to-emerald-800"],
+html.theme-blue [class*="to-emerald-900"] {
+  --tw-gradient-to: #1E3A8A !important;
+}
+
+html.theme-blue [class*="via-emerald-50"],
+html.theme-blue [class*="from-emerald-50"],
+html.theme-blue [class*="to-emerald-50"] {
+  --tw-gradient-via: #EFF6FF !important;
+}
+
+/* Disable text selection site-wide everywhere on website */
+*,
+*::before,
+*::after {
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+}
+
+/* Maintain normal text typing/selection inside input fields, textareas, and editable areas */
+input,
+textarea,
+[contenteditable="true"] {
+  user-select: text !important;
+  -webkit-user-select: text !important;
+  -moz-user-select: text !important;
+  -ms-user-select: text !important;
+}
+
+/* Smooth Infinite Marquee Animation */
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes marquee-reverse {
+  0% {
+    transform: translateX(-50%);
+  }
+
+  100% {
+    transform: translateX(0%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 35s linear infinite;
+}
+
+.animate-marquee-reverse {
+  display: flex;
+  width: max-content;
+  animation: marquee-reverse 35s linear infinite;
+}
+
+.marquee-container:hover .animate-marquee,
+.marquee-container:hover .animate-marquee-reverse,
+.animate-marquee:hover,
+.animate-marquee-reverse:hover {
+  animation-play-state: paused !important;
+}
+
+@theme inline {
+  --font-sans: 'Poppins', sans-serif;
+  --font-serif: 'Poppins', sans-serif;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: 'Poppins', sans-serif;
+    @apply bg-background text-foreground antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: 'Poppins', sans-serif;
+    @apply font-bold tracking-tight;
+  }
+
+  h1 {
+    @apply text-3xl lg:text-5xl;
+  }
+
+  h2 {
+    @apply text-2xl lg:text-3xl;
+  }
+
+  h3 {
+    @apply text-xl lg:text-2xl;
+  }
+
+  h4 {
+    @apply text-lg;
+  }
+}
+
+/* Custom scrollbar utilities */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  /* IE and Edge */
+  scrollbar-width: none;
+  /* Firefox */
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+  /* Chrome, Safari and Opera */
+}
+
+/* Glassmorphism utility */
+.glass {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(16px) saturate(180%);
+  -webkit-backdrop-filter: blur(16px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.glass-light {
+  background: rgba(255, 255, 255, 0.65);
+  backdrop-filter: blur(16px) saturate(180%);
+  -webkit-backdrop-filter: blur(16px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+/* Animations */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes bellShake {
+  0% {
+    transform: rotate(0);
+  }
+
+  15% {
+    transform: rotate(12deg);
+  }
+
+  30% {
+    transform: rotate(-10deg);
+  }
+
+  45% {
+    transform: rotate(8deg);
+  }
+
+  60% {
+    transform: rotate(-6deg);
+  }
+
+  75% {
+    transform: rotate(3deg);
+  }
+
+  100% {
+    transform: rotate(0);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.animate-fade-up {
+  animation: fadeUp 0.6s ease-out forwards;
+}
+
+.animate-bell-shake {
+  animation: bellShake 0.6s ease-in-out;
+}
+
+.animate-shimmer {
+  background: linear-gradient(90deg, transparent 0%, rgba(255, 255, 255, 0.08) 50%, transparent 100%);
+  background-size: 200% 100%;
+  animation: shimmer 2s infinite;
+}
+
+/* Ambient Hero Background Zoom Breathing Effect */
+@keyframes heroZoom {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.08);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.animate-hero-zoom {
+  animation: heroZoom 14s ease-out 1 forwards;
+  will-change: transform;
+  transform-origin: center center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-hero-zoom {
+    animation: none !important;
+  }
+}
+
+/* Card hover lift utility */
+.card-hover {
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow:
+    0 20px 60px -12px rgba(15, 23, 42, 0.15),
+    0 8px 24px -8px rgba(15, 109, 78, 0.08);
+}
+
+/* Section container */
+.section-container {
+  @apply mx-auto max-w-7xl px-4 sm:px-6 lg:px-8;
+}
+
+/* Disable text selection on public pages, keeping inputs & forms selectable */
+.public-no-select {
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+}
+
+.public-no-select input,
+.public-no-select textarea,
+.public-no-select select,
+.public-no-select [contenteditable="true"] {
+  user-select: text;
+  -webkit-user-select: text;
+  -moz-user-select: text;
+  -ms-user-select: text;
+}
